@@ -3,7 +3,7 @@
 <PAGE xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../css/schema.xsd" xml:lang="en">
 <TITLE>Codex CLI</TITLE>
 <PATH>notes/codex.xml</PATH>
-<DATE><YEAR>2026</YEAR><MONTH>11</MONTH><DAY>24</DAY></DATE>
+<DATE><YEAR>2026</YEAR><MONTH>12</MONTH><DAY>2</DAY></DATE>
 <CONTENT>
 Command line (<X><T>doc</T><A>https://learn.chatgpt.com/docs/cli/reference</A><L>en</L><F>HTML</F></X>)
 <DEFINITIONTABLE>
@@ -153,16 +153,34 @@ Slash commands (<X><T>doc</T><A>https://learn.chatgpt.com/docs/cli/slash-command
     <DESC>Choose a syntax-highlighting theme.</DESC>
   </ROW>
 </DEFINITIONTABLE>
-<BLIST>
-  <ITEM>To declare a global MCP server
-    <CODESAMPLE language="bash">codex mcp add \
+<BR/>
+MCP Servers (<X><T>doc</T><A>https://learn.chatgpt.com/docs/cli/reference#codex-mcp</A><L>en</L><F>HTML</F></X>)
+<DEFINITIONTABLE>
+  <ROW>
+    <TERM><CODEROUTINE>codex mcp add &lt;name&gt; -- &lt;command&gt;</CODEROUTINE></TERM>
+    <DESC>Register a server using a stdio launcher command.
+      <CODESAMPLE language="bash">codex mcp add \
 gitlab \
 --env GITLAB_PERSONAL_ACCESS_TOKEN="$GITLAB_TOKEN" \
 --env GITLAB_API_URL="https://gitlab.com" \
 --env GITLAB_PERMISSION_MODE=readonly \
 --env GITLAB_TOOLSETS=projects,merge_requests,issues \
 -- npx -y @zereight/mcp-gitlab@2.1.65</CODESAMPLE>
-      (Declaring a local server needs to modify <CODEFILENAME>.codex/config.toml</CODEFILENAME>.)</ITEM>
-</BLIST></CONTENT>
+      (Declaring a local server needs to modify <CODEFILENAME>.codex/config.toml</CODEFILENAME>.)</DESC>
+  </ROW>
+  <ROW>
+    <TERM><CODEROUTINE>codex mcp get &lt;name&gt;</CODEROUTINE></TERM>
+    <DESC>Show a specific server configuration.</DESC>
+  </ROW>
+  <ROW>
+    <TERM><CODEROUTINE>codex mcp list</CODEROUTINE></TERM>
+    <DESC>List configured MCP servers.</DESC>
+  </ROW>
+  <ROW>
+    <TERM><CODEROUTINE>codex mcp remove &lt;name&gt;</CODEROUTINE></TERM>
+    <DESC>Delete a stored MCP server definition.</DESC>
+  </ROW>
+</DEFINITIONTABLE>
+</CONTENT>
 <X><T>links</T><A>../links/aiopenai.html#codexcli</A><L>en</L><F>HTML</F></X>
 </PAGE>
