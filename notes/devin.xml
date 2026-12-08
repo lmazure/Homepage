@@ -88,6 +88,18 @@ Command line
 Slash commands (<X><T>doc</T><A>https://docs.devin.ai/cli/essential-commands#slash-commands</A><L>en</L><F>HTML</F></X>)
 <DEFINITIONTABLE>
   <ROW>
+    <TERM><CODEROUTINE>/model [adaptive|swe-2.1|swe-2|…]</CODEROUTINE></TERM>
+    <DESC>Interactively choose a model, or specify one directly.</DESC>
+  </ROW>
+  <ROW>
+    <TERM><CODEROUTINE>/usage</CODEROUTINE></TERM>
+    <DESC>Show session usage of credits / ACUs.</DESC>
+  </ROW>
+  <ROW>
+    <TERM><CODEROUTINE>/context</CODEROUTINE></TERM>
+    <DESC>Show context window usage.</DESC>
+  </ROW>
+  <ROW>
     <TERM><CODEROUTINE>/exit</CODEROUTINE><BR/>
       <CODEROUTINE>/quit</CODEROUTINE></TERM>
     <DESC>Exit the CLI.</DESC>

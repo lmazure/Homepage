@@ -3,7 +3,7 @@
 <PAGE xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../css/schema.xsd" xml:lang="en">
 <TITLE>npm</TITLE>
 <PATH>notes/npm.xml</PATH>
-<DATE><YEAR>2025</YEAR><MONTH>12</MONTH><DAY>16</DAY></DATE>
+<DATE><YEAR>2026</YEAR><MONTH>12</MONTH><DAY>8</DAY></DATE>
 <CONTENT>
 <BLIST>
   <ITEM>Display the npm version
@@ -34,6 +34,9 @@
       <CODESAMPLE language="bash"><PROMPT/>npm i &lt;package-name&gt;</CODESAMPLE>
     </ITEM>
   </BLIST></ITEM>
+  <ITEM>list the outdated packages
+    <CODESAMPLE language="bash"><PROMPT/>npm outdated [&lt;package-spec&gt; …</CODESAMPLE>
+  </ITEM>
   <ITEM><BLIST><TITLE>Update a package</TITLE>
     <ITEM>Update <CODEROUTINE>&lt;package-name&gt;</CODEROUTINE> without updating <CODEFILENAME>package.json</CODEFILENAME>
       <CODESAMPLE language="bash"><PROMPT/>npm update &lt;package-name&gt;</CODESAMPLE>
