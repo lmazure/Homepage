@@ -3,7 +3,7 @@
 <PAGE xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../css/schema.xsd" xml:lang="en">
 <TITLE>Unix file utilities</TITLE>
 <PATH>notes/unixfu.xml</PATH>
-<DATE><YEAR>2026</YEAR><MONTH>7</MONTH><DAY>15</DAY></DATE>
+<DATE><YEAR>2026</YEAR><MONTH>12</MONTH><DAY>8</DAY></DATE>
 <CONTENT>
 <DEFINITIONTABLE>
   <ROW>
@@ -13,7 +13,7 @@
   <ROW>
     <TERM><CODEROUTINE>ls -a</CODEROUTINE><BR/>
       <CODEROUTINE>ls --all</CODEROUTINE></TERM>
-    <DESC>list all entries including those starting with a dot .</DESC>
+    <DESC>list all entries including those starting with a dot</DESC>
   </ROW>
   <ROW>
     <TERM><CODEROUTINE>ls -d</CODEROUTINE></TERM>
@@ -475,6 +475,14 @@ look for duplicated words:
   <ROW>
     <TERM><CODEROUTINE>head -c -23</CODEROUTINE></TERM>
     <DESC>display all but the 23 last characters</DESC>
+  </ROW>
+</DEFINITIONTABLE>
+<BR/>
+<BR/>
+<DEFINITIONTABLE>
+  <ROW>
+    <TERM><CODEROUTINE><X><T>nl</T><A>https://man7.org/linux/man-pages/man1/nl.1.html</A><L>en</L><F>HTML</F></X></CODEROUTINE></TERM>
+    <DESC>number lines of files</DESC>
   </ROW>
 </DEFINITIONTABLE>
 <BR/>
