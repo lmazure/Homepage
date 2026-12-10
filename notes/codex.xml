@@ -3,7 +3,7 @@
 <PAGE xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../css/schema.xsd" xml:lang="en">
 <TITLE>Codex CLI</TITLE>
 <PATH>notes/codex.xml</PATH>
-<DATE><YEAR>2026</YEAR><MONTH>12</MONTH><DAY>2</DAY></DATE>
+<DATE><YEAR>2026</YEAR><MONTH>12</MONTH><DAY>9</DAY></DATE>
 <CONTENT>
 Command line (<X><T>doc</T><A>https://learn.chatgpt.com/docs/cli/reference</A><L>en</L><F>HTML</F></X>)
 <DEFINITIONTABLE>
@@ -14,6 +14,10 @@ Command line (<X><T>doc</T><A>https://learn.chatgpt.com/docs/cli/reference</A><L
   <ROW>
     <TERM><CODEROUTINE>codex update</CODEROUTINE></TERM>
     <DESC>Check for and apply a Codex CLI update when the installed release supports self-update.</DESC>
+  </ROW>
+  <ROW>
+    <TERM><CODEROUTINE>codex --worktree</CODEROUTINE></TERM>
+    <DESC>Start in a new managed Git worktree.</DESC>
   </ROW>
   <ROW>
     <TERM><CODEROUTINE>codex app-server daemon update</CODEROUTINE></TERM>
