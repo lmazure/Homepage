@@ -3,8 +3,15 @@
 <PAGE xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../css/schema.xsd" xml:lang="en">
 <TITLE>Eclipse</TITLE>
 <PATH>notes/eclipse.xml</PATH>
-<DATE><YEAR>2026</YEAR><MONTH>8</MONTH><DAY>24</DAY></DATE>
+<DATE><YEAR>2026</YEAR><MONTH>12</MONTH><DAY>20</DAY></DATE>
 <CONTENT>
+<U><B>Command line (<X><T>doc</T><A>https://help.eclipse.org/latest/index.jsp?topic=%2Forg.eclipse.platform.doc.isv%2Freference%2Fmisc%2Fruntime-options.html</A><L>en</L><F>HTML</F></X>)</B></U>
+<DEFINITIONTABLE>
+  <ROW>
+    <TERM><CODEROUTINE>-clean</CODEROUTINE></TERM>
+    <DESC>Clean OSGI cache.</DESC>
+  </ROW>
+</DEFINITIONTABLE>
 <BLIST><TITLE><U><B>Project management</B></U></TITLE>
   <ITEM>create a project on an existing source hierarchy<BR/>
     <CODEMENU>File<CODEMENU>New<CODEMENU>Project…<CODEMENU>Java Project</CODEMENU></CODEMENU></CODEMENU></CODEMENU><BR/>
@@ -565,7 +572,6 @@ in Debug window
     once the perspective is displayed, in the <CODEMENU>Script Explorer</CODEMENU> view, right-click on the project and select <CODEMENU>Configure<CODEMENU>Add JavaScript support…</CODEMENU></CODEMENU></ITEM>
 </BLIST>
 <BLIST><TITLE>Used extensions</TITLE>
-  <ITEM><X><T>Codeium</T><A>https://marketplace.eclipse.org/content/codeium</A><L>en</L><F>HTML</F></X></ITEM>
   <ITEM><X><T>SonarQube for IDE</T><A>https://marketplace.eclipse.org/content/sonarqube-ide</A><L>en</L><F>HTML</F></X></ITEM>
 </BLIST>
 </CONTENT>
