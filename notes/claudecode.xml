@@ -3,7 +3,7 @@
 <PAGE xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../css/schema.xsd" xml:lang="en">
 <TITLE>Claude Code</TITLE>
 <PATH>notes/claudecode.xml</PATH>
-<DATE><YEAR>2026</YEAR><MONTH>12</MONTH><DAY>2</DAY></DATE>
+<DATE><YEAR>2026</YEAR><MONTH>12</MONTH><DAY>21</DAY></DATE>
 <CONTENT>
 Command line (<X><T>doc</T><A>https://code.claude.com/docs/en/cli-reference</A><L>en</L><F>HTML</F></X>)
 <DEFINITIONTABLE>
@@ -381,7 +381,9 @@ Skills (<X><T>doc</T><A>https://code.claude.com/docs/en/commands</A><L>en</L><F>
 <PROMPT/>claude -p "..."</CODESAMPLE>
     </ITEM>
   </BLIST></ITEM>
-  <ITEM>To declare a local MCP server
+  <ITEM>To see the collected memories
+    <CODESAMPLE>code ~/.claude/projects/-home-laurent-code-GitLab-henixdevelopment/memory/</CODESAMPLE></ITEM>
+  <ITEM>To declare a local GitLab MCP server
     <CODESAMPLE language="bash">claude mcp add \
   --scope local \
   --transport stdio \
@@ -390,8 +392,16 @@ Skills (<X><T>doc</T><A>https://code.claude.com/docs/en/commands</A><L>en</L><F>
   --env GITLAB_PERMISSION_MODE=readonly \
   --env GITLAB_TOOLSETS=projects,merge_requests,issues \
   -- sh -c 'GITLAB_PERSONAL_ACCESS_TOKEN="${GITLAB_TOKEN:?GITLAB_TOKEN is not set}" exec npx -y @zereight/mcp-gitlab@2.1.65'</CODESAMPLE></ITEM>
-  <ITEM>To see the collected memories
-    <CODESAMPLE>code ~/.claude/projects/-home-laurent-code-GitLab-henixdevelopment/memory/</CODESAMPLE></ITEM>
+  <ITEM>To declare a local SonarQube MCP server
+    <CODESAMPLE language="bash">claude mcp add sonarqube \
+  --env SONARQUBE_TOKEN=&lt;SonarQube token&gt; \
+  --env SONARQUBE_ORG=&lt;organization&gt; \
+  --env SONARQUBE_READ_ONLY=true \
+  --env SONARQUBE_TOOLSETS=issues,projects,quality-gates,rules \
+  -- docker run --init --pull=always -i --rm \
+  -e SONARQUBE_TOKEN -e SONARQUBE_ORG -e SONARQUBE_READ_ONLY -e SONARQUBE_TOOLSETS \
+  sonarsource/sonarqube-mcp
+</CODESAMPLE></ITEM>
 </BLIST></CONTENT>
 <X><T>links</T><A>../links/aianthropic.html#claudecode</A><L>en</L><F>HTML</F></X>
 </PAGE>
