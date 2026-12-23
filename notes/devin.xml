@@ -3,7 +3,7 @@
 <PAGE xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../css/schema.xsd" xml:lang="en">
 <TITLE>Devin</TITLE>
 <PATH>notes/devin.xml</PATH>
-<DATE><YEAR>2026</YEAR><MONTH>12</MONTH><DAY>20</DAY></DATE>
+<DATE><YEAR>2026</YEAR><MONTH>12</MONTH><DAY>23</DAY></DATE>
 <CONTENT>
 Installation
 <BLIST>
@@ -109,6 +109,10 @@ Slash commands (<X><T>doc</T><A>https://docs.devin.ai/cli/essential-commands#sla
     <DESC>Clear conversation history.</DESC>
   </ROW>
 </DEFINITIONTABLE>
+<BR/>
+<BR/>
+Display the current plan
+<CODESAMPLE language="bash">code $(ls -t /c/users/lmazure/.devin/plans/*.md | head -1)</CODESAMPLE>
 <BR/>
 <BR/>
 Install zereight’s MCP server (check version at <X><T>https://github.com/zereight/gitlab-mcp/releases</T><A>https://github.com/zereight/gitlab-mcp/releases</A><L>en</L><F>HTML</F></X>, add a cooldown)
