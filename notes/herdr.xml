@@ -3,7 +3,7 @@
 <PAGE xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../css/schema.xsd" xml:lang="en">
 <TITLE>Herdr</TITLE>
 <PATH>notes/herdr.xml</PATH>
-<DATE><YEAR>2026</YEAR><MONTH>11</MONTH><DAY>18</DAY></DATE>
+<DATE><YEAR>2026</YEAR><MONTH>12</MONTH><DAY>25</DAY></DATE>
 <CONTENT>
 <BLIST>
   <ITEM>Display the version
@@ -14,6 +14,10 @@
   </ITEM>
   <ITEM>UI
     <DEFINITIONTABLE>
+      <ROW>
+        <TERM><MODIFIERKEY id="Ctrl"/><KEY id="B"/><KEY id="G"/></TERM>
+        <DESC>Search and jump to any workspace, tab, or agent.</DESC>
+      </ROW>
       <ROW>
         <TERM><MODIFIERKEY id="Ctrl"/><KEY id="B"/><KEY id="B"/></TERM>
         <DESC>Toggle sidebar</DESC>
